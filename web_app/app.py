@@ -1,0 +1,1 @@
+print('Web app placeholder')
